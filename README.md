@@ -25,6 +25,14 @@ The classic T-Display has no onboard tilt or motion sensor. Its GPIO 0 button
 can switch between the two landscape orientations if the board is mounted
 upside down.
 
+## Demo
+
+[Watch the ticker running](docs/media/ticker-demo.mp4).
+
+| NVDA display | ANT display |
+| --- | --- |
+| [<img src="docs/media/ticker-nvda.jpg" alt="TTGO T-Display showing the NVDA quote and intraday price chart" width="360">](docs/media/ticker-nvda.jpg) | [<img src="docs/media/ticker-ant.jpg" alt="TTGO T-Display showing the ANT quote and intraday price chart" width="360">](docs/media/ticker-ant.jpg) |
+
 ## Configure and upload
 
 1. Install PlatformIO Core or the PlatformIO IDE extension.
